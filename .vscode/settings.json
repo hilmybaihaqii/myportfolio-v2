@@ -1,0 +1,6 @@
+{
+  // Tailwind v4 memakai at-rule seperti @theme; perlakukan file CSS sebagai Tailwind CSS
+  "files.associations": {
+    "*.css": "tailwindcss"
+  }
+}

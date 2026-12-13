@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Figure & engine Hairline yang di-generate oleh hairline/sync.mjs
+    "src/components/illustrations/hairline/**",
+    // Halaman uji hasil build skill hairline-create
+    "hairline/*.html",
   ]),
 ]);
 

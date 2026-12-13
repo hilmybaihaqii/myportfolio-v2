@@ -1,6 +1,6 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# dependencies
+# ── Dependencies (dipasang ulang lewat `npm install`) ──
 /node_modules
 /.pnp
 .pnp.*
@@ -10,32 +10,59 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
-/coverage
-
-# next.js
+# ── Hasil build Next.js (dibuat ulang lewat `npm run build` / `npm run dev`) ──
 /.next/
 /out/
-
-# production
 /build
+/dist
 
-# misc
-.DS_Store
+# ── Testing ──
+/coverage
+
+# ── Rahasia: API key, token, password. JANGAN PERNAH di-push ──
+.env*
+!.env.example
 *.pem
+*.key
+*.p12
+*.pfx
 
-# debug
+# ── Deploy ──
+.vercel
+.netlify
+
+# ── TypeScript & cache tooling ──
+*.tsbuildinfo
+next-env.d.ts
+.eslintcache
+.turbo
+
+# ── Log ──
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
-.env*
+# ── File sistem operasi ──
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
 
-# vercel
-.vercel
+# ── Editor: hanya pengaturan bersama yang ikut di-push ──
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# ── Alat AI lokal (Claude Code, graphify) ──
+.claude/
+graphify-out/
+
+# ── Hasil uji skill hairline-create (dibuat ulang oleh look.mjs) ──
+/hairline/*.html
+/hairline/*.png
